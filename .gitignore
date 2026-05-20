@@ -15,3 +15,8 @@ cabal.sandbox.config
 /dist-newstyle/
 /etna/dist-newstyle/
 /.marauders/
+
+# etna runtime artifacts (auto-added)
+/coverage/
+*.profraw
+/profdata/
